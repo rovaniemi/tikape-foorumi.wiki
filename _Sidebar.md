@@ -6,6 +6,6 @@
 - [Käskyt kolmelle tärkeimmälle kaaviot](https://github.com/)
 
 # Käyttötapaukset
-  - [Lisää viesti](https://github.com/)
+  - [Lisää viesti](https://github.com/rovaniemi/tikape-foorumi/wiki/K%C3%A4ytt%C3%B6tapaukset)
   - [...](https://github.com/)
   - [...](https://github.com/)
