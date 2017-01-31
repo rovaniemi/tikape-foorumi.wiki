@@ -1,7 +1,15 @@
 ## Kategoria
   - Id _(int)_ **Pk**
+  - nimi _(Varchar)_
+  - kuvaus _(Varchar)_
 
-## Aihe
+## Keskustelu
+  - kategoria **Fk**
+  - Id _(int)_ **Pk**
+  - otsikko _(Varchar)_
+  - aika _(Timestamp)_
 
 ## Viesti
-  - Id _(string)_ **Pk**
+  - keskustelu **fk**
+  - viesti _(varchar)_ 
+  - aika _(timestamp)_
