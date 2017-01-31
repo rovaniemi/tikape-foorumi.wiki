@@ -1,5 +1,5 @@
 # Kaaviot
-- [Käsitekaavio](https://github.com/)
+- [Käsitekaavio](https://github.com/rovaniemi/tikape-foorumi/wiki/K%C3%A4sitekaavio)
 - [Tietokantakaavio](https://github.com/)
 
 # SQL-käskyt
