@@ -3,7 +3,7 @@
 - [Tietokantakaavio](https://github.com/rovaniemi/tikape-foorumi/wiki/Tietokantakaavio)
 
 # SQL-käskyt
-- [Käskyt kolmelle tärkeimmälle kaaviot](https://github.com/rovaniemi/tikape-foorumi/wiki/SQL-lauseet)
+- [Kolmen tärkeimmän taulun luonti](https://github.com/rovaniemi/tikape-foorumi/wiki/SQL-lauseet)
 
 # Käyttötapaukset
   - [Lisää viesti](https://github.com/rovaniemi/tikape-foorumi/wiki/K%C3%A4ytt%C3%B6tapaukset)
