@@ -13,3 +13,5 @@
   - keskustelu **fk**
   - viesti _(varchar)_ 
   - aika _(timestamp)_
+
+![](http://yuml.me/80e55825)
