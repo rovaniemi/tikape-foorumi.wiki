@@ -1,1 +1,1 @@
-![Tietokantakaavio](https://yuml.me/feeb20d0)
+![Tietokantakaavio](https://yuml.me/c8c2b2bc)
