@@ -14,4 +14,6 @@
   - viesti _(varchar)_ 
   - aika _(timestamp)_
 
+## Käsitekaavio kuvana
+
 ![](http://yuml.me/80e55825)
